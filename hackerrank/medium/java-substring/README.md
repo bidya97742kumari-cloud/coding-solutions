@@ -26,7 +26,7 @@ Print the substring in the inclusive range from $start$ to $end-1$.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T17:52:30.718Z  
+**Submitted:** 2026-12-10T17:52:46.498Z  
 
 ```java
 import java.io.*;
